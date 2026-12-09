@@ -1,0 +1,63 @@
+/* ==========================================================================
+   Design tokens (from the GreatFrontEnd style guide)
+   ========================================================================== */
+:root {
+  /* Colors */
+  --color-white: #ffffff;        /* white */
+  --color-indigo-700: #4338ca;   /* primary */
+  --color-red-600: #dc2626;      /* destructive */
+  --color-neutral-200: #e6e6e6;  /* borders / light surfaces */
+  --color-neutral-900: #171717;  /* text */
+
+  /* Typography */
+  --font-family: "Noto Sans", sans-serif;
+  --text-sm: 0.875rem;           /* 14px */
+  --leading-sm: 1.25rem;         /* 20px */
+}
+
+/* ==========================================================================
+   Reset
+   ========================================================================== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+/* ==========================================================================
+   Base
+   ========================================================================== */
+body {
+  min-height: 100vh;
+  font-family: var(--font-family);
+  font-size: var(--text-sm);
+  line-height: var(--leading-sm);
+  color: var(--color-neutral-900);
+  background-color: var(--color-white);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ==========================================================================
+   Layout
+   ========================================================================== */
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 1rem;
+}
+
+.button-container {
+  /* button component styles go here */
+}
